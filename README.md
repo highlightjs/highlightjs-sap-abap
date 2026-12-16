@@ -13,6 +13,18 @@ SAP ABAP highlighting for highlight.js
 npm run build-cdn
 ```
 
+## Tests
+
+Use a current Node.js 22 or 24 release to run the grammar tests:
+
+```sh
+npm ci --ignore-scripts
+npm test
+```
+
+Mocha 12's dependencies currently resolve to older `glob` and `minimatch`
+versions. The test-only overrides pin patched versions until Mocha updates.
+
 ## Usage
 
 Simply include the Highlight.js library in your webpage or Node app, then load this module.
