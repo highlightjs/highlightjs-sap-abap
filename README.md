@@ -15,7 +15,7 @@ npm run build-cdn
 
 ## Tests
 
-Use a current Node.js 22 or 24 release to run the grammar tests:
+Use a current Node.js 24 or 26 release to run the grammar tests:
 
 ```sh
 npm ci --ignore-scripts
